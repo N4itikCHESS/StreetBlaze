@@ -1,6 +1,8 @@
 # Street Blaze
 
 **Street Blaze** is a retro `240×320` HTML5 arcade street racing game built to run directly in any modern browser — from desktop computers and Android/iOS smartphones to compact `240×360` keypad phones — packaged as a **single self-contained HTML5 file** with zero external asset dependencies.
+---
+Play it: `https://n4itikchess.github.io/StreetBlaze/`
 
 ---
 
